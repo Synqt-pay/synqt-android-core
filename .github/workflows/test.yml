@@ -1,7 +1,7 @@
 name: Tests
 
-# Runs on every branch push, so a new branch is tested straight away. Docs-only pushes are skipped. Public repo, so the
-# runner minutes are free; the timeout and the cancel-in-progress rule keep a stuck or superseded run short.
+# Runs on every branch push, so a new branch is tested straight away. Docs-only pushes are skipped. The steps live in
+# synqt-pay/synqt-workflows. Public repo, so the runner minutes are free.
 on:
   push:
     branches: ['**']
@@ -16,19 +16,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          path: android-core
-      - uses: actions/setup-java@v6
-        with:
-          distribution: temurin
-          java-version: 17
-      - uses: gradle/actions/setup-gradle@v6
-      - name: Accept Android SDK licences
-        run: yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
-      - name: Unit tests
-        working-directory: android-core
-        run: ./gradlew :synqt-sdk-core:testDebugUnitTest -q
+    uses: synqt-pay/synqt-workflows/.github/workflows/android.yml@shared-workflows
+    with:
+      dir: android-core
+      module: synqt-sdk-core
