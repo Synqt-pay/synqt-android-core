@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-Please report security problems privately, not in a public issue or pull request. Use GitHub's "Report a vulnerability" button on this repo's Security tab, which opens a private advisory that only SYNQT can see.
+Please report security problems privately, not in a public issue or pull request. Use GitHub's "Report a vulnerability" button on this repo's Security tab, which opens a private advisory that only Synqt can see.
 
 Include what you can of:
 
@@ -13,7 +13,7 @@ Include what you can of:
 
 Never include real payer data, card numbers, tokens or merchant keys in a report; use dummy values.
 
-SYNQT acknowledges reports within a few working days, keeps you informed while we fix it, and credits you in the advisory if you want.
+Synqt acknowledges reports within a few working days, keeps you informed while we fix it, and credits you in the advisory if you want.
 
 ## Supported versions
 
