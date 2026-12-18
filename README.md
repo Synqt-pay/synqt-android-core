@@ -52,13 +52,13 @@ The core is on Maven Central as `com.synqt:synqt-android-core`. No token or extr
 ```kotlin
 // app/build.gradle.kts
 dependencies {
-    implementation("com.synqt:synqt-android-core:0.1.0")
+    implementation("com.synqt:synqt-android-core:0.3.1")
 }
 ```
 
 Apps that show the payment sheet need `com.synqt:synqt-android-ui` instead, which brings this package with it.
 
-Below 1.0, a minor release (0.2.0) may break the API, so pin the minor version on purpose.
+Below 1.0, a minor release (0.4.0) may break the API, so pin the minor version on purpose.
 
 ## Making a payin
 
