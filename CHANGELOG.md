@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (Unreleased)
+## 0.3.1 (Unreleased)
 
 Split out of the Android SDK: the models and client live here as `com.synqt:synqt-android-core`; the payment sheet is in `com.synqt:synqt-android-ui`.
 

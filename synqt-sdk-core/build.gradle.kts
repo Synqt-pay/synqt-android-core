@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "com.synqt"
-version = "0.1.0" // the payment sheet and the card add-on publish the same version and depend on this one
+version = "0.3.1" // the payment sheet and the card add-on publish the same version and depend on this one
 
 android {
     namespace = "com.synqt.sdk.core"
