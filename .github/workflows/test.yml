@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   test:
-    uses: synqt-pay/synqt-workflows/.github/workflows/android.yml@shared-workflows
+    uses: synqt-pay/synqt-workflows/.github/workflows/android.yml@main
     with:
       dir: android-core
       module: synqt-sdk-core
